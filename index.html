@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>💕 Score 10 to get the prize!! :)) 💕</h1>
+        <div id="score">Score: 0</div>
+        <div id="game">
+            <canvas id="canvas" width="400" height="400"></canvas>
+        </div>
+        <div id="controls">
+            <button id="reset">Reset Game</button>
+        </div>
+    </div>
+
+    <!-- Modal for Valentine question -->
+    <div id="valentineModal" class="modal">
+        <div class="modal-content">
+            <p>Can you be my Valentine? 💖</p>
+            <button id="yesBtn">Yes! 💕</button>
+            <button id="noBtn">No 😢</button>
+        </div>
+    </div>
+
+    <!-- Modal for "Please say yes" -->
+    <div id="noModal" class="modal">
+        <div class="modal-content">
+            <p>Please say yes! 🥺</p>
+            <button id="tryAgainBtn">Try Again</button>
+        </div>
+    </div>
+
+    <!-- Modal for sweet message -->
+    <div id="yesModal" class="modal">
+        <div class="modal-content">
+            <p>An early happy Valentine's Day. Since I can't give you a real flower just yet, this is the only thing i can give you right now.
+
+There's something I need to tell you. I have such deep feelings for you, but the timing isn't right not because of you, but because of me. I believe you deserve nothing less than the very best, and I am committed to becoming that person.
+
+I want you to know that I find you utterly beautiful, with or without makeup. Your radiance comes from within.
+
+My hope—my sincere wish—is that one day, when I've become the man you deserve, I might earn the chance to be by your side as your boyfriend. 💕</p>
+            <button id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <!-- Background music -->
+    <audio id="bgMusic" loop>
+        <source src="MLMAM.mp4" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

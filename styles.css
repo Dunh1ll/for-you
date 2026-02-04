@@ -1,0 +1,86 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #001f3f 0%, #87CEEB 100%); /* Navy to baby blue gradient */
+    color: #ffffff; /* White text for contrast */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#game-container {
+    text-align: center;
+    background: rgba(135, 206, 235, 0.9); /* Semi-transparent baby blue */
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 31, 63, 0.3); /* Soft navy shadow */
+    border: 2px solid #001f3f; /* Navy border */
+}
+h1 {
+    color: #001f3f; /* Navy for title */
+    text-shadow: 2px 2px 4px rgba(135, 206, 235, 0.5); /* Baby blue shadow */
+}
+#score {
+    font-size: 24px;
+    color: #001f3f; /* Navy */
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(135, 206, 235, 0.3);
+}
+canvas {
+    border: 5px solid #001f3f; /* Navy border */
+    background: linear-gradient(to bottom, #001f3f, #87CEEB); /* Navy to baby blue gradient */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 31, 63, 0.2);
+}
+#controls {
+    margin-top: 15px;
+}
+button {
+    margin: 5px;
+    padding: 12px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #001f3f, #87CEEB); /* Navy to baby blue */
+    color: white;
+    border: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 31, 63, 0.2);
+}
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #87CEEB, #001f3f); /* Reverse for hover */
+    box-shadow: 0 6px 12px rgba(0, 31, 63, 0.3);
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 31, 63, 0.7); /* Navy overlay */
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.5s;
+}
+.modal-content {
+    background: linear-gradient(45deg, #001f3f, #87CEEB); /* Navy to baby blue */
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 31, 63, 0.4);
+    animation: slideIn 0.5s;
+    color: #ffffff;
+    border: 2px solid #87CEEB; /* Baby blue border */
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
